@@ -4,6 +4,7 @@ import Dashboard from './pages/Dashboard';
 import Beds from './pages/Beds';
 import Plant from './pages/Plant';
 import BedDetail from './pages/BedDetail';
+import FarmMap from './pages/FarmMap';
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
           <Route path="/" element={<Dashboard />} />
           <Route path="/beds" element={<Beds />} />
           <Route path="/plant" element={<Plant />} />
+          <Route path="/map" element={<FarmMap />} />
           <Route path="/bed/:id" element={<BedDetail />} />
         </Routes>
         <NavBar />

@@ -2,8 +2,9 @@ import { NavLink } from 'react-router-dom';
 
 const links = [
   { to: '/', label: '대시보드', icon: '🌱' },
+  { to: '/map', label: '지도', icon: '🗺' },
   { to: '/beds', label: '이랑', icon: '🪴' },
-  { to: '/plant', label: '파종 등록', icon: '✏️' },
+  { to: '/plant', label: '파종', icon: '✏️' },
 ];
 
 export default function NavBar() {
