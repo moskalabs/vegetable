@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f0fdf4;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1a2e1a;
+}
+
+#root {
+  min-height: 100vh;
+}
